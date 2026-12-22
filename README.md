@@ -6,12 +6,12 @@
 
 **AI Builder | Game Developer | Computer Vision Engineer | ENTC Student**
 
-I build things that see, think and play — a local-first AI assistant called JARVIS, computer-vision systems that read attention and emotion, and games people can actually play. B.Tech in Electronics & Telecommunication at MIT Academy of Engineering, Pune (2024–2028), learning by shipping.
+I build things that see, think and play — computer-vision systems that read attention and emotion, and games people can actually play. B.Tech in Electronics & Telecommunication at MIT Academy of Engineering, Pune (2024–2028), learning by shipping.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Take%20the%20Ride-ff9a8b?style=for-the-badge&logo=vercel&logoColor=white)](https://anushkasharma38.github.io/Anushka-Sharma/)
 [![itch.io](https://img.shields.io/badge/itch.io-Play%20Pocket%20Planets-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://anushkasharma38.itch.io/pocket-planets)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FF9A8B&width=520&lines=Building+JARVIS%2C+my+own+AI+assistant;Computer+Vision+%2B+DeepFace;Games+that+people+play;Let's+build+something+together!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FF9A8B&width=520&lines=Building+AI+that+sees+and+plays;Computer+Vision+%2B+DeepFace;Games+that+people+play;Let's+build+something+together!" alt="Typing SVG" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=anushkasharma38&label=Profile%20Views&color=ff9a8b&style=flat)
 
@@ -19,14 +19,14 @@ I build things that see, think and play — a local-first AI assistant called JA
 
 ## **💻 About Me**
 
-- 🔭 I'm currently building **JARVIS** — a modular, local-first personal AI assistant (FastAPI + Ollama + Whisper)
+- 🔭 I'm currently building **AI + computer-vision systems and games** — from attention analytics to playable worlds
 - 🌱 I'm currently learning **Agentic AI, Unity game development and ROS**
 - 💬 Ask me about **Python, Computer Vision, DeepFace, React, Django, Arduino**
 - 👨‍💻 My Portfolio is available at **[anushkasharma38.github.io/Anushka-Sharma](https://anushkasharma38.github.io/Anushka-Sharma/)** — an interactive 3D ride through my work 🏍️
-- 📫 How to reach me **202401070227@mitaoe.ac.in**
+- 📫 How to reach me **anushkasharma9731@gmail.com** · 📱 **+91 7276718919**
 - ⚡ **Fun fact →**
 
-  > *I don't just use AI tools — I build my own, then teach them to talk back.*
+  > *I don't just use AI tools — I build my own, then ship them for people to play with.*
 
 <div align="center">
 <img src="https://media.tenor.com/LnQjpWaW8rAAAAAj/happy-coding.gif" width="220"/>
@@ -34,7 +34,8 @@ I build things that see, think and play — a local-first AI assistant called JA
 
 ## **Socials**
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:202401070227@mitaoe.ac.in)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anushkasharma9731@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B91%207276718919-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+917276718919)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://anushkasharma38.github.io/Anushka-Sharma/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anushkasharma38)
 [![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://anushkasharma38.itch.io/pocket-planets)
@@ -44,7 +45,6 @@ I build things that see, think and play — a local-first AI assistant called JA
 
 | Project | What it is |
 |---|---|
-| 🤖 **JARVIS** | Local-first personal AI assistant — voice, memory, computer control |
 | 🪐 **[Pocket Planets](https://anushkasharma38.itch.io/pocket-planets)** | HTML5 merge game, live on itch.io |
 | 🌩️ **[VajraNet](https://vajranet-de9h.onrender.com/)** | Atmospheric intelligence — radar, satellite, storm tracking |
 | 🚆 **[RailNexus](https://github.com/anushkasharma38/RailNexus)** | Smart India Hackathon railway operations prototype |
