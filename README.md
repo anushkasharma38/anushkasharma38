@@ -62,13 +62,102 @@ I build things that see, think and play — computer-vision systems that read at
 
 ## 🚀 Featured Projects
 
-| Project | What it is |
-|---|---|
-| 🪐 **[Pocket Planets](https://anushkasharma38.itch.io/pocket-planets)** | HTML5 merge game, live on itch.io |
-| 🌩️ **[VajraNet](https://vajranet-de9h.onrender.com/)** | Atmospheric intelligence — radar, satellite, storm tracking |
-| 🚆 **[RailNexus](https://github.com/anushkasharma38/RailNexus)** | Smart India Hackathon railway operations prototype |
-| 🥗 **[NutriBot](https://github.com/anushkasharma38/nutribot-ai-nutrition-advisor)** | AI nutrition advisor agent |
-| 🌑 **Project Nightfall** | Original Unity survival-horror game in development |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://anushkasharma38.itch.io/pocket-planets"><img src="cards/pocket-planets.svg" width="100%" alt="Pocket Planets"/></a>
+
+`01 // HTML5 GAME · MERGE & ORBIT`
+
+### [POCKET PLANETS — MERGE & ORBIT](https://anushkasharma38.itch.io/pocket-planets)
+
+A single-file planet-merging game where dropped worlds collide, chain-merge and grow into bigger planets — physics, missions, unlockable themes and saved progress, playable right in the browser.
+
+`HTML5 · JavaScript · Canvas · Physics`
+
+↗ [INSPECT REPOSITORY](https://anushkasharma38.itch.io/pocket-planets)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://vajranet-de9h.onrender.com/"><img src="cards/vajranet.svg" width="100%" alt="VajraNet"/></a>
+
+`02 // ATMOSPHERIC INTELLIGENCE · LIVE`
+
+### [VAJRANET — STORM INTELLIGENCE](https://vajranet-de9h.onrender.com/)
+
+An atmospheric-intelligence platform tracking radar, satellite and storm activity in real time — live on Render, turning raw weather data into decisions people can act on.
+
+`Python · Django · APIs · Data Viz`
+
+↗ [INSPECT REPOSITORY](https://vajranet-de9h.onrender.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anushkasharma38/RailNexus"><img src="cards/railnexus.svg" width="100%" alt="RailNexus"/></a>
+
+`03 // SMART INDIA HACKATHON · RAILWAYS`
+
+### [RAILNEXUS — RAILWAY OPERATIONS](https://github.com/anushkasharma38/RailNexus)
+
+A railway-operations prototype for automatic block planning and maintenance scheduling — built for Smart India Hackathon 2026 to keep trains moving safely and on time.
+
+`React · Django · PostgreSQL · REST`
+
+↗ [INSPECT REPOSITORY](https://github.com/anushkasharma38/RailNexus)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/anushkasharma38/nutribot-ai-nutrition-advisor"><img src="cards/nutribot.svg" width="100%" alt="NutriBot"/></a>
+
+`04 // AI AGENT · NUTRITION`
+
+### [NUTRIBOT — AI NUTRITION ADVISOR](https://github.com/anushkasharma38/nutribot-ai-nutrition-advisor)
+
+An AI nutrition agent that turns everyday food choices into personalised guidance — smart meal advice that adapts to your goals, habits and what's on your plate.
+
+`Python · AI Agents · APIs`
+
+↗ [INSPECT REPOSITORY](https://github.com/anushkasharma38/nutribot-ai-nutrition-advisor)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="cards/nightfall.svg" width="100%" alt="Project Nightfall"/>
+
+`05 // UNITY · SURVIVAL HORROR`
+
+### PROJECT NIGHTFALL — SURVIVAL HORROR
+
+An original third-person survival-horror game set in Vantage City — Ethan Cross, the HELIX Corporation, and something called THE ARCHON waiting in the dark. In development for PC & Android.
+
+`Unity 6 · C# · URP · Android`
+
+↗ INSPECT REPOSITORY — *coming soon*
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<br><br>
+
+### ✨ More on the way
+
+*Always chasing the next idea worth building.*
+
+<br>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Take%20the%20Ride-ff9a8b?style=for-the-badge&logo=vercel&logoColor=white)](https://anushkasharma38.github.io/Anushka-Sharma/)
+
+</td>
+</tr>
+</table>
 
 ## 🎓 Journey
 

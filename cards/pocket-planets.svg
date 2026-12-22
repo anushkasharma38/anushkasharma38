@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<rect width="800" height="420" fill="#1b1040"/>
+<circle cx="640" cy="120" r="170" fill="#ff9a8b" opacity="0.14"/>
+<circle cx="120" cy="360" r="130" fill="#ff9a8b" opacity="0.10"/>
+<g stroke="#ff9a8b" stroke-width="3" fill="none" opacity="0.9">
+<path d="M28 58 V28 H58"/><path d="M742 28 H772 V58"/><path d="M772 362 V392 H742"/><path d="M58 392 H28 V362"/>
+</g>
+<text x="56" y="96" font-family="monospace" font-size="21" letter-spacing="4" fill="#ff9a8b">MERGE & ORBIT</text>
+<text x="54" y="152" font-family="Arial, sans-serif" font-weight="bold" font-size="46" fill="#ffffff">POCKET PLANETS</text>
+<rect x="56" y="176" width="120" height="5" fill="#ff9a8b"/>
+<text x="56" y="252" font-family="monospace" font-size="26" fill="#ffffff" opacity="0.55">● ● ●</text>
+<text x="600" y="300" font-size="150" text-anchor="middle">🪐</text>
+<text x="56" y="362" font-family="monospace" font-size="19" fill="#ffffff" opacity="0.7">ANUSHKA SHARMA</text>
+</svg>
