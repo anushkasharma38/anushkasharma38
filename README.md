@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:2b1055,50:7597de,100:ff9a8b&text=ANUSHKA%20SHARMA&section=header&fontSize=70&fontAlignY=35&animation=fadeIn&desc=AI%20Builder%20%7C%20Game%20Developer%20%7C%20Computer%20Vision%20Engineer&descSize=21&descAlignY=58&fontColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:2b1055,50:7597de,100:ff9a8b&text=ANUSHKA%20SHARMA&section=header&fontSize=70&fontAlignY=35&animation=fadeIn&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20DevOps%20Enthusiast&descSize=21&descAlignY=58&fontColor=ffffff" width="100%"/>
 
 ## Hi 👋, I'm ANUSHKA SHARMA!
 
-**AI Builder | Game Developer | Computer Vision Engineer | ENTC Student**
+**Full-Stack Developer | AI/ML Engineer | DevOps Enthusiast | E&TC**
 
-I build things that see, think and play — computer-vision systems that read attention and emotion, and games people can actually play. B.Tech in Electronics & Telecommunication at MIT Academy of Engineering, Pune (2024–2028), learning by shipping.
+I build intelligent applications, scalable web solutions, and AI-powered systems. Passionate about Full-Stack Development, Artificial Intelligence, Machine Learning, DevOps, Cloud Computing, and Database Management. B.Tech in Electronics & Telecommunication at MIT Academy of Engineering, Pune (2024–2028), turning ideas into real-world technology.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Take%20the%20Ride-ff9a8b?style=for-the-badge&logo=vercel&logoColor=white)](https://anushkasharma38.github.io/Anushka-Sharma/)
 [![itch.io](https://img.shields.io/badge/itch.io-Play%20Pocket%20Planets-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://anushkasharma38.itch.io/pocket-planets)
