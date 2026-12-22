@@ -21,18 +21,26 @@ I build things that see, think and play — computer-vision systems that read at
 
 ## **💻 About Me**
 
-- 🔭 I'm currently building **AI + computer-vision systems and games** — from attention analytics to playable worlds
-- 🌱 I'm currently learning **Agentic AI, Unity game development and ROS**
+<table>
+<tr>
+<td width="62%" valign="top">
+
+- 🚀 **Building AI-powered projects and contributing to Open Source.**
+- 🎯 **Goal: Create products that solve real-world problems.**
+- 🎨 **Passionate about AI, astronomy, art, painting, and building things that matter.**
+- ✨ **Always chasing the next idea worth building.**
+- 🌱 Currently learning **Agentic AI, Unity game development and ROS**
 - 💬 Ask me about **Python, Computer Vision, DeepFace, React, Django, Arduino**
 - 👨‍💻 My Portfolio is available at **[anushkasharma38.github.io/Anushka-Sharma](https://anushkasharma38.github.io/Anushka-Sharma/)** — an interactive 3D ride through my work 🏍️
 - 📫 How to reach me **anushkasharma9731@gmail.com** · 📱 **+91 7276718919**
-- ⚡ **Fun fact →**
+- ⚡ **Fun fact →** *I don't just use AI tools — I build my own, then ship them for people to play with.*
 
-  > *I don't just use AI tools — I build my own, then ship them for people to play with.*
-
-<div align="center">
-<img src="https://media.tenor.com/LnQjpWaW8rAAAAAj/happy-coding.gif" width="220"/>
-</div>
+</td>
+<td width="38%" valign="top" align="center">
+<img src="coder-girl.webp" width="300" alt="Anushka — coder illustration"/>
+</td>
+</tr>
+</table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
