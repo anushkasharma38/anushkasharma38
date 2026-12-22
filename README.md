@@ -51,7 +51,7 @@ I build things that see, think and play — computer-vision systems that read at
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://anushkasharma38.github.io/Anushka-Sharma/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anushkasharma38)
 [![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://anushkasharma38.itch.io/pocket-planets)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aage.kya.hoga.daily/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40anushkasharmxa-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anushkasharmxa/)
 
 ## Support:
 
