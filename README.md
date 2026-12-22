@@ -55,6 +55,7 @@ I build things that see, think and play — computer-vision systems that read at
 
 ## Support:
 
+<a href="https://www.buymeacoffee.com/anushkasharma38"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee"/></a>
 <a href="https://ko-fi.com/anushkasharma38"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=3" height="50" alt="Ko-fi"/></a>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
